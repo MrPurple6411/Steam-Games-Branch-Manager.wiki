@@ -50,8 +50,8 @@ Now when you are switching a branch from the default beta to a new one.
 
 This will make steam overwrite the acf symlink with a new actual acf file that you will then need to move into your branches folder 
 
-![explorer_Rhq5NVaCC3](https://user-images.githubusercontent.com/7858500/155016376-1b8bc886-04c5-4fef-8d57-d7791)
+![explorer_Rhq5NVaCC3](https://user-images.githubusercontent.com/7858500/155016376-1b8bc886-04c5-4fef-8d57-d7791a3cfa7d.jpg)
 ![explorer_yfh3ZC4hDF](https://user-images.githubusercontent.com/7858500/155016384-e0ad0bf7-7d85-42d2-bf9a-a963fa6f6150.jpg)
-a3cfa7d.jpg)
+
 
 after which you will need to toggle that branch off and then back on in this manager for it to recreate the correct symlink.
