@@ -38,10 +38,20 @@ You can enable or disable branches by clicking then in the branches list. If no 
 ![image](https://user-images.githubusercontent.com/7858500/154936496-c910b87b-e448-4af5-a37f-bc4bb5a5b626.png)
 ![image](https://user-images.githubusercontent.com/7858500/154936534-30309323-9683-4455-8cf7-cde16da5a4d9.png)
 
-
 Selecting a Branch and then Hitting the Delete Button Under the Branches list will delete ONLY that Branch.
 
 Selecting the Delete under the Games list will delete the currently highlighted game and revert it back to the way it was before this program added it.
 
 
+Now when you are switching a branch from the default beta to a new one.
 
+![image](https://user-images.githubusercontent.com/7858500/155016223-4ef68a05-ade8-4a9a-be04-7af0602ff6e1.png)
+![steam_dWi0OpsTsK](https://user-images.githubusercontent.com/7858500/155016349-a926c0f6-780c-4ea8-a49b-5cf2c171d5b8.jpg)
+
+This will make steam overwrite the acf symlink with a new actual acf file that you will then need to move into your branches folder 
+
+![explorer_Rhq5NVaCC3](https://user-images.githubusercontent.com/7858500/155016376-1b8bc886-04c5-4fef-8d57-d7791
+![explorer_yfh3ZC4hDF](https://user-images.githubusercontent.com/7858500/155016384-e0ad0bf7-7d85-42d2-bf9a-a963fa6f6150.jpg)
+a3cfa7d.jpg)
+
+after which you will need to toggle that branch off and then back on in this manager for it to recreate the correct symlink.
