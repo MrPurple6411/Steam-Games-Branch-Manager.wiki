@@ -55,3 +55,7 @@ This will make steam overwrite the acf symlink with a new actual acf file that y
 
 
 after which you will need to toggle that branch off and then back on in this manager for it to recreate the correct symlink.
+![Steam_Games_Branch_Manager_geL8gmtvFE](https://user-images.githubusercontent.com/7858500/155017111-b342f6e4-dd3f-4aef-92e0-46b99d97209d.jpg)
+![Steam_Games_Branch_Manager_Rnm0E6sNeC](https://user-images.githubusercontent.com/7858500/155017114-dff66c4f-e05c-4fce-8b33-7df053e43e87.jpg)
+![explorer_JGkpBtTjKP](https://user-images.githubusercontent.com/7858500/155017118-4d662eae-4ca8-4ef9-a5aa-a8cef263dd2b.jpg)
+
