@@ -40,7 +40,7 @@ You can enable or disable branches by clicking then in the branches list. If no 
 
 Selecting a Branch and then Hitting the Delete Button Under the Branches list will delete ONLY that Branch.
 
-Selecting the Delete under the Games list will delete the currently highlighted game and revert it back to the way it was before this program added it.
+Selecting the Delete under the Games list will delete the currently highlighted game including all of the non original branches and then revert it back to the way it was before this program added it.
 
 
 Now when you are switching a branch from the default beta to a new one.
