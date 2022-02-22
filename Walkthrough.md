@@ -13,8 +13,9 @@ Then you select the game folder from the common dir.
 
 ![Steam_Games_Branch_Manager_vQJHMvYuae](https://user-images.githubusercontent.com/7858500/154934951-988bbc32-caeb-4f92-967a-3f393ba25dc5.jpg)
 
-Then you select the .acf file for the game from the steamapps folder
+Then you select the .acf file for the game from the steamapps folder. In order to find the correct one you need to get the steam app id like this 
 
+![image](https://user-images.githubusercontent.com/7858500/155162331-ae4ec879-23fd-491d-af39-eaaba8c8e012.png)
 ![image](https://user-images.githubusercontent.com/7858500/154935042-e2cc7b9e-0755-4e9d-b402-03783b6b1e7e.png)
 
 And it will then prepare by Moving the original game folder and acf file into a new folder and making a symlink to it from the there 
